@@ -1,0 +1,30 @@
+span {
+    color: white;
+    font-family:"Arial", "Gill Sans MT", "Trebuchet MS", sans-serif;
+    text-align: center;
+    font-size: 50px;
+}
+
+p { 
+    margin-top: 2%;
+    margin-bottom: 1%;
+    border-radius: 2%;
+}
+
+body {
+    background-image: url(obsa.jpg);
+    
+  .opaque-form {
+      background-color: rgba(300, 300, 300, 0.8); 
+      padding: 25px;
+      border-radius: 10px;
+      margin-left: 5%;
+      margin-right: 5%;
+      margin-bottom: 5%;
+      box-shadow: 0 4px 15px black;
+}
+}
+
+.custom-footer {
+    background-color: #043354;
+}
